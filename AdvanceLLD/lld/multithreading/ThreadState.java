@@ -10,6 +10,7 @@ public class ThreadState {
             System.out.println("Vedant01 state: " + Thread.currentThread().getState());
             System.out.println("Name of thread is: " + Thread.currentThread().getName());
         });
+
         t1.setName("Vedant-01");
 
         // RUNNABLE state

@@ -17,16 +17,17 @@ public class RaceCondition {
 
         // expected outcome: 20000
         t1.start();
-
-        try {
-            t1.join();
-        } catch (Exception e) {
-
-        }
+//
+//        try {
+//            t1.join();
+//        } catch (Exception e) {
+//
+//        }
 
         t2.start();
 
         try {
+            t1.join();
             t2.join();
         } catch (Exception e) {
 

@@ -2,7 +2,7 @@ package multithreading;
 
 // stale read issue from cache
 public class Visibility {
-    volatile static boolean flag = false;
+    static boolean flag = false;
 
     public static void main(String[] args) {
         Thread t1 = new Thread(() -> {
